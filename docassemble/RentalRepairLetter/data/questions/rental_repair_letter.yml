@@ -918,7 +918,7 @@ subquestion: |
   % if ordinance_check == "chicago":
   Other options besides rent deduction may be listed in your letter. Since these options can affect your rental agreement, you may want to talk to a lawyer using [**Get Legal Help**](https://www.illinoislegalaid.org/get-legal-help) or learn more about [**Chicago's Department of Housing's services for renters**](https://www.chicago.gov/city/en/depts/doh/provdrs/renters/svcs.html) before taking action.
   % elif ordinance_check == "dekalb":
-  Other options besides rent deduction may be listed in your letter. Since these options can affect your rental agreement, you may want to talk to a lawyer using [**Get Legal Help**](https://www.illinoislegalaid.org/get-legal-help) or <a href="tel:+18157482070">**call the City of DeKalb's Code Enforcement Division at (815) 748-2070**</a> before taking action.
+  Other options besides rent deduction may be listed in your letter. Since these options can affect your rental agreement, you may want to talk to a lawyer using [**Get Legal Help**](https://www.illinoislegalaid.org/get-legal-help) or call the City of DeKalb's Code Enforcement Division at <a href="tel:+18157482070">**(815) 748-2070**</a> before taking action.
   % elif ordinance_check == "oak park":
   Other options besides rent deduction may be listed in your letter. Since these options can affect your rental agreement, you may want to talk to a lawyer using [**Get Legal Help**](https://www.illinoislegalaid.org/get-legal-help) before taking action.
 
@@ -1132,7 +1132,7 @@ continue button field: dekalb_routine_after
 question: |
   After sending your letter
 subquestion: |
-  After getting the letter, your landlord will have to make the repair in 14 days. After that time limit, you should <a href="tel:+18157482070">**call the City of DeKalb's Code Enforcement Division at (815) 748-2070**</a> and ask to have an inspector come to your apartment.
+  After getting the letter, your landlord will have to make the repair in 14 days. After that time limit, you should call the City of DeKalb's Code Enforcement Division at <a href="tel:+18157482070">**(815) 748-2070**</a> and ask to have an inspector come to your apartment.
 ---
 id: generic after
 continue button field: generic_after
